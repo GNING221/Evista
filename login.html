@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Connexion Admin | Evista Makup</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <div class="login-card">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <h1>EVISTA</h1>
+                <span>MAKUP & BEAUTY</span>
+            </div>
+
+            <div class="login-heading">
+                <h2>Espace administrateur</h2>
+                <p>Connectez-vous pour gérer votre salon.</p>
+            </div>
+
+            <!-- FORMULAIRE -->
+            <form id="loginForm">
+
+                <!-- EMAIL -->
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Votre adresse email"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- MOT DE PASSE -->
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Votre mot de passe"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="togglePassword"
+                            class="toggle-password"
+                            aria-label="Afficher le mot de passe"
+                        >
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- MESSAGE -->
+                <p id="loginMessage" class="login-message" role="alert"></p>
+
+                <!-- BOUTON -->
+                <button type="submit" id="loginButton" class="login-button">
+                    <span>Se connecter</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <!-- RETOUR SITE -->
+            <a href="../index.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Retour au site
+            </a>
+
+        </div>
+
+        <footer>
+            © <span id="year"></span> Evista Makup. Tous droits réservés.
+        </footer>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="login.js"></script>
+
+</body>
+</html>
